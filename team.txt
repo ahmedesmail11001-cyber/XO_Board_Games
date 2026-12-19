@@ -1,0 +1,21 @@
+// File with team details and who did which part of the code
+SECTION:  S15
+
+ID2:                                         20250047
+NAME2:                              Ahmed Magdy Mahmoud
+FILES2:                                        Game 1 ,2  
+===============================================================
+
+ID4:                                         20250363
+NAME4:                       Abdulrahman shawky Mahmoud
+FILES4:                                       Game 3 , 4  
+===============================================================
+
+ID1:                                         20250807
+NAME1:                        Mahmoud Waleed Saad Ahmed
+FILES1:                                       GAME 5 , 6    
+===============================================================
+
+ID3:                                         20251006
+NAME3:                           AHmed Ismail Omran Ali
+FILES3:                                       Game 7 , 8===============================================================
