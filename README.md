@@ -49,7 +49,7 @@ The same game logic runs in a **console menu** and in a **Qt GUI** ("Titan Grid"
 | 8 | Pyramid Tic-Tac-Toe | Pyramid board with rows of 1, 3 and 5 squares. First to align three marks wins. |
 | 9 |	Numerical Tic-Tac-Toe	3x3| Player 1 uses odd numbers, Player 2 uses even numbers, each number once. A line that sums to 15 wins. |
 | 10 | Obstacles Tic-Tac-Toe	6x6 | Two random obstacles are added after every round and cannot be used. First to align four marks wins. |
-| 13 | Memory Tic-Tac-Toe	3x3. Marks are hidden as soon as they are placed. First to align three hidden marks wins. |
+| 13 | Memory Tic-Tac-Toe	3x3 | Marks are hidden as soon as they are placed. First to align three hidden marks wins. |
 
 
 Games planned for the GUI menu (see the Figma prototype): Four-in-a-row, Word Tic-Tac-Toe and Obstacles Tic-Tac-Toe.
